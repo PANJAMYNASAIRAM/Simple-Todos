@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Simple-Todos/static/css/main.aac70278.css",
+    "main.js": "/Simple-Todos/static/js/main.66dec713.js",
+    "static/js/453.66e8e8a5.chunk.js": "/Simple-Todos/static/js/453.66e8e8a5.chunk.js",
+    "index.html": "/Simple-Todos/index.html",
+    "main.aac70278.css.map": "/Simple-Todos/static/css/main.aac70278.css.map",
+    "main.66dec713.js.map": "/Simple-Todos/static/js/main.66dec713.js.map",
+    "453.66e8e8a5.chunk.js.map": "/Simple-Todos/static/js/453.66e8e8a5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aac70278.css",
+    "static/js/main.66dec713.js"
+  ]
+}
