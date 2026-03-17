@@ -1,3 +1,55 @@
+
+##Project Description
+
+The Simple Todos App is a React-based application that allows users to manage a list of tasks efficiently. Users can view a list of predefined todos and remove tasks once completed.
+
+This project demonstrates fundamental React concepts like state management, component communication, and list rendering.
+
+##Features
+
+📝 Display Todo List
+Shows a list of tasks in a clean UI.
+
+❌ Delete Todo
+Users can remove any task from the list.
+
+⚡ Dynamic UI Update
+Updates the UI instantly when a todo is deleted.
+
+🔁 Reusable Components
+Uses a separate TodoItem component for each task.
+
+📦 State Management
+Handles todos using React state. 
+
+##Technologies Used
+
+React JS
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+JSX
+
+Class Components 
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/Simple-Todos.git
+2. Go to project folder "cd Simple-Todos"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/Simple-Todos
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
